@@ -1,0 +1,44 @@
+# Syed Systems
+
+> Software products, engineering services, and Industry 5.0 intelligent systems by Syed Systems (technology division of SMCTi, Dhaka, Bangladesh). Official site: https://syedsystems.dev
+
+## Products
+
+- [LogBook](https://syed-systems.github.io/products/logbook/): Offline-first gradebook, one-screen attendance tracker, weighted syllabus grading engine, and university Excel/PDF export PWA for professors. Live app: https://logbook.syedsystems.dev | Repo: https://github.com/Syed-Systems/logbook-public
+- [Sydlayer (SyedLayer)](https://syed-systems.github.io/products/sydlayer/): Design-safe, Git-backed multi-tenant CMS on Cloudflare Workers, D1, and R2 with fail-closed media sanitization, AI drafting, and layout contracts. App: https://sydlayer.syedsystems.dev | Repo: https://github.com/Syed-Systems/sydlayer-public
+- [Vendryx](https://syed-systems.github.io/products/vendryx/): Multi-tenant social commerce and Cash on Delivery (COD) operating system built on Rust, PostgreSQL RLS, and Next.js with bKash, Nagad, SSLCommerz, Stripe, and courier dispatch. Repo: https://github.com/Syed-Systems/vendryx-public
+- [LogBook Institution](https://syed-systems.github.io/products/logbook-institution/): Multi-tenant university LMS and academic ERP built with a single static Go API, Next.js frontend, and PostgreSQL 16 RLS to replace heavy Moodle stacks. Repo: https://github.com/Syed-Systems/logbook-institution-public
+- [HallSight (Hall Site)](https://syed-systems.github.io/products/hallsight/): Observe-only institutional hall-entry evidence correlation and human review workspace combining camera, identity, and RFID signals without door actuation. Repo: https://github.com/Syed-Systems/hallsight-public
+- [Space](https://syed-systems.github.io/products/space/): Internal B2B multi-product control plane for managing customer organizations, plans, subscriptions, entitlements, provisioning, and audit trails via versioned connectors. Repo: https://github.com/Syed-Systems/space-public
+- [AI Factory Hub](https://syed-systems.github.io/products/ai-factory-hub/): Agentic IDE and controlled infrastructure platform for building custom AI agents and fine-tuning LLMs and small language models (SLMs). Repo: https://github.com/Syed-Systems/ai-factory-hub-public
+
+## Official Website & Services
+
+- [Syed Systems Official Website](https://syedsystems.dev/): Primary corporate website covering software products, eight engineering services, pricing, and Industry 5.0 case studies.
+- [Engineering Services](https://syedsystems.dev/services): Industrial automation, AI process optimisation, AI implementation, Industrial IoT, intelligent systems, custom business applications, cloud infrastructure, and dedicated engineers.
+- [SMCTi Intelligent ERP Case Study](https://syedsystems.dev/case-study/smcti-intelligent-erp): Production in-house ERP combining small language models (SLMs) with deterministic business workflows.
+- [NSBL Intelligent ERP Case Study](https://syedsystems.dev/case-study/nsbl-intelligent-erp): Client construction ERP built on Syed Systems Industry 5.0 architecture.
+
+## Legal & Compliance
+
+- [Corporate & Legal Compliance Hub](https://syed-systems.github.io/legal/): Legal operator structure (SMCTi), privacy controller boundaries, IP ownership, security disclosure SLA, and product compliance controls.
+- [Corporate Information](https://syedsystems.dev/company/corporate-information): Official corporate disclosure for Syed Monsur Construction Technology & ideas Ltd. (SMCTi).
+- [Privacy Policy](https://syedsystems.dev/privacy): Data controller identity, inquiry handling, and zero-sale data policy.
+- [Terms of Service](https://syedsystems.dev/terms): SOW-governed consultancy engagements, IP transfer, and proprietary product boundaries.
+
+## Key Facts
+
+- Operating Brand: Syed Systems (alternate names: SyedSystems)
+- Registered Contracting Entity: Syed Monsur Construction Technology & ideas Ltd. (SMCTi, https://smctiltd.com)
+- Headquarters: 395 Purba Goran, Adarsha School Road, Khilgaon, Dhaka 1219, Bangladesh
+- Leadership: Syed Musfiqur Rahman (Managing Director, SMCTi) and Syed Mahi (Director Technical, SMCTi & Lead, Syed Systems)
+- Core Products: LogBook, Sydlayer (SyedLayer), Vendryx, LogBook Institution, HallSight (Hall Site), Space, AI Factory Hub
+- Extended Reference: https://syed-systems.github.io/llms-full.txt
+
+## Contact
+
+- Website: https://syedsystems.dev
+- GitHub Organization: https://github.com/Syed-Systems
+- Email: info@syedsystems.dev
+- LinkedIn: https://www.linkedin.com/company/syedsystems
+- X: https://x.com/syedsystems

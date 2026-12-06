@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+<title id="title">Sydlayer by Syed Systems</title><desc id="desc">Sydlayer product logo with layered mark and Syed Systems endorsement.</desc>
+<g transform="translate(38 54) scale(1.15)">
+  <path d="M12 22 48 3 84 22 48 42Z" fill="#F8FAFC"/>
+  <path d="M60 9 84 22 60 35 48 29Z" fill="#EF3B2D"/>
+  <path d="M12 39 48 58 84 39 84 53 48 72 12 53Z" fill="#F8FAFC"/>
+  <path d="M12 58 48 77 84 58 84 72 48 91 12 72Z" fill="#F8FAFC"/>
+</g>
+<text x="160" y="133" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="98" font-weight="700" letter-spacing="-5.8">sydlayer<tspan fill="#EF3B2D">.</tspan></text><text x="151" y="174" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="4.2" fill="#AAB0B8">A SYED SYSTEMS PRODUCT</text></svg>

@@ -1,0 +1,89 @@
+# Syed Systems — Full Reference (llms-full.txt)
+
+> Complete corporate, product, engineering services, architecture, and legal compliance reference for Syed Systems (technology division of SMCTi, Dhaka, Bangladesh). Last updated: 2026-12-06.
+
+## 1. Corporate Identity & Governance
+
+- **Brand Name:** Syed Systems
+- **Registered Legal & Contracting Entity:** Syed Monsur Construction Technology & ideas Ltd. (SMCTi) — https://smctiltd.com
+- **Relationship:** Syed Systems is the internal software, technology, and engineering consultancy division of SMCTi. Where formal contracts or invoicing apply, SMCTi is the legal entity.
+- **Address:** 395 Purba Goran, Adarsha School Road, Khilgaon, Dhaka 1219, Bangladesh
+- **Leadership:**
+  - Syed Musfiqur Rahman — Managing Director, SMCTi (md@smctiltd.com)
+  - Syed Mahi — Technical Director, SMCTi & Lead, Syed Systems (mahi@syedsystems.dev)
+- **Official Web Properties:**
+  - Primary Website: https://syedsystems.dev
+  - GitHub Organization: https://github.com/Syed-Systems
+  - GitHub Showcase Hub: https://syed-systems.github.io/
+  - LinkedIn: https://www.linkedin.com/company/syedsystems
+  - X (Twitter): https://x.com/syedsystems
+  - Capability Statement PDF: https://syedsystems.dev/docs/syed-systems-capability-statement.pdf
+- **Legal & Security Links:**
+  - Corporate Information: https://syedsystems.dev/company/corporate-information
+  - Privacy Policy: https://syedsystems.dev/privacy
+  - Terms of Service: https://syedsystems.dev/terms
+  - Security Disclosure: info@syedsystems.dev (48-business-hour acknowledgment SLA)
+
+## 2. Software Products Catalog
+
+### 2.1 LogBook (Live — Individual Educators)
+- **Official URL:** https://logbook.syedsystems.dev
+- **Product Page:** https://syedsystems.dev/products/logbook
+- **GitHub Showcase:** https://github.com/Syed-Systems/logbook-public
+- **GitHub Pages:** https://syed-systems.github.io/products/logbook/
+- **Summary:** Free, offline-first gradebook, one-screen attendance workspace (P/A/L/E shortcuts), deterministic weighted syllabus grading engine (Keep Best N, drop-lowest, replacement rules, extra credit, attendance conversion), University Export Center (.xlsx, .pdf, .docx, .csv), and individualized student email outbox without CC/BCC exposure.
+- **Security & Compliance:** Application-managed AES-256-GCM envelope encryption, strict workspace isolation, encrypted offline browser cache, read-only Google Classroom sync, FERPA/GDPR-aligned ownership, zero student logins, zero ads.
+
+### 2.2 Sydlayer / SyedLayer (Production / Pilot — Design-Safe Multi-Tenant CMS)
+- **Tagline:** "Your content. Your design, intact."
+- **Canonical Production App URL:** https://sydlayer.syedsystems.dev
+- **GitHub Showcase:** https://github.com/Syed-Systems/sydlayer-public
+- **GitHub Pages:** https://syed-systems.github.io/products/sydlayer/
+- **Summary:** Centrally deployed, Git-backed multi-tenant CMS extending open-source Pages CMS (pagescms@3.0.0) on Cloudflare Workers, D1, R2, and Cloudflare Images. Built for non-technical portfolio, academic, and corporate site owners managed by Syed Systems so customers update approved text, media, and documents via forms or Syed Systems AI without breaking site layouts or touching GitHub/CI.
+- **Architecture & Security:** Canonical site content stays in private per-site GitHub repositories accessed via repo-scoped GitHub App installation tokens; operational metadata lives in Cloudflare D1; uploaded media passes through a fail-closed 3-bucket Cloudflare R2 quarantine -> Cloudflare Images EXIF/GPS-stripped WebP reconstruction -> public/private pipeline, plus an isolated Cloudflare Container PDF CDR release gate (qpdf + ClamAV). Layout integrity is enforced deterministically via `site.contract.yml` and GitHub QA gates. Billing runs via Paddle (`/pay`).
+
+### 2.3 Vendryx (Available — Multi-Tenant Social Commerce & COD Operating System)
+- **Product Page:** https://syedsystems.dev/products/vendryx
+- **GitHub Showcase:** https://github.com/Syed-Systems/vendryx-public
+- **Source Repository:** https://github.com/Syed-Systems/vendryx-commerce
+- **GitHub Pages:** https://syed-systems.github.io/products/vendryx/
+- **Summary:** Hosted, multi-tenant commerce operating system for merchants selling via Facebook, Instagram, TikTok, WhatsApp, and their own branded storefront with Cash on Delivery (COD) workflows. Features an Apple HIG merchant dashboard, unified Next.js 15 multi-tenant storefront runtime with SSR design tokens, social order review queue, guest checkout, COD fraud scoring, payment gateways (Stripe, bKash, Nagad, SSLCommerz), and automated courier dispatch (Pathao, Steadfast, RedX).
+- **Architecture & Pricing:** Single compiled Rust modular monolith (Axum, Diesel, durable Postgres SAGA workflows, exact decimal money) backed by PostgreSQL 16 `FORCE ROW LEVEL SECURITY` (`tenant_id` on every row) and Redis. Plans: Indefinite Free tier (100 products, 3 staff seats) and Pro tier ($20/month or BDT 1,500/month, 10% discount on 12+ months).
+
+### 2.4 LogBook Institution (Active Development — Multi-Tenant University LMS & Academic ERP)
+- **GitHub Showcase:** https://github.com/Syed-Systems/logbook-institution-public
+- **GitHub Pages:** https://syed-systems.github.io/products/logbook-institution/
+- **Summary:** Distinct from LogBook (individual professors), LogBook Institution is a university-scale multi-tenant LMS and academic ERP built with a single static Go API (chi v5 + pgx v5), Next.js App Router frontend, and PostgreSQL 16 RLS. Engineered to deliver comprehensive Moodle-class institutional capabilities plus offline-first grading, field-level score encryption, OBE/accreditation reporting, white-label multi-tenancy, finance, and timetable generation on modest campus hardware (4 GB VMs) and intermittent connectivity.
+- **Security:** Single Go write/authorization surface (Next.js never queries PostgreSQL directly), JWT-derived `org_id` RLS enforcement, automated tenant-isolation tests, and negative capability tests.
+
+### 2.5 HallSight / Hall Site (Research Prototype / Scoped Pilot — Institutional Entry Evidence Review)
+- **Tagline:** "Observe. Correlate. Review."
+- **Product Page:** https://syedsystems.dev/products/hall-site
+- **GitHub Showcase:** https://github.com/Syed-Systems/hallsight-public
+- **GitHub Pages:** https://syed-systems.github.io/products/hallsight/
+- **Summary:** Observe-only institutional hall-entry evidence correlation workspace combining gate camera footage, enrolled identity records, and RFID credential scans so authorized hall staff can review entry consistency, uncertainty, calibration, and system health.
+- **Safety Boundary:** Strictly `ObserveOnly` by design. HallSight cannot unlock, lock, or actuate doors and is not an access-control, disciplinary, or certified biometric product. Architecture separates `hall-vision` (Rust edge node with disk-backed outbox over outbound mTLS), `hall-control` (Rust Loco service owning PostgreSQL, policy, and audit), and `hall-dashboard` (Next.js operator UI).
+
+### 2.6 Space (Early Foundation — Internal Multi-Product SaaS Control Plane)
+- **Product Page:** https://syedsystems.dev/products/space
+- **GitHub Showcase:** https://github.com/Syed-Systems/space-public
+- **GitHub Pages:** https://syed-systems.github.io/products/space/
+- **Summary:** Internal B2B operations console and control plane where Syed Systems products (Vendryx, ERP, LMS, and future platforms) converge via versioned connector contracts to manage customer organizations, product catalogs, plans, subscriptions, entitlements, provisioning, billing, workforce access, and immutable audit logs without direct cross-database access. Built with a Rust/Axum workspace, PostgreSQL, Microsoft Entra ID OIDC/PKCE auth, and a Vite/React operator UI.
+
+### 2.7 AI Factory Hub (In Development — Agentic IDE & Controlled Model Infrastructure)
+- **Product Page:** https://syedsystems.dev/products/ai-factory-hub
+- **GitHub Showcase:** https://github.com/Syed-Systems/ai-factory-hub-public
+- **GitHub Pages:** https://syed-systems.github.io/products/ai-factory-hub/
+- **Summary:** Agentic IDE and controlled AI infrastructure platform enabling teams to chat with AI, build and orchestrate custom agents, and fine-tune LLMs and small language models (SLMs) across dataset preparation, evaluation pipelines, prompt/tool/rule orchestration, and dedicated model serving.
+
+## 3. Engineering Services & Case Studies
+
+- **Services (https://syedsystems.dev/services):** Industrial automation, AI process optimisation, AI implementation, Industrial IoT integration, intelligent systems (Industry 5.0), custom business applications, cloud & infrastructure (AWS, Azure, OCI, Cloudflare, edge/self-hosted), and dedicated engineers. Software foundations start from USD 699.
+- **Case Studies:**
+  - SMCTi Intelligent ERP (https://syedsystems.dev/case-study/smcti-intelligent-erp) — In-operation construction & engineering ERP using SLMs inside deterministic workflows.
+  - NSBL Intelligent ERP (https://syedsystems.dev/case-study/nsbl-intelligent-erp) — Production client construction ERP built on the same Industry 5.0 architecture.
+
+## 4. Open-Source Utilities
+
+- email-automator (MIT): https://github.com/Syed-Systems/email-automator
+- Classroom-Management-System: https://github.com/Syed-Systems/Classroom-Management-System
