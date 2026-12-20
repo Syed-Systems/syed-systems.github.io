@@ -43,6 +43,7 @@
 - **Architecture & Security:** Canonical site content stays in private per-site GitHub repositories accessed via repo-scoped GitHub App installation tokens; operational metadata lives in Cloudflare D1; uploaded media passes through a fail-closed 3-bucket Cloudflare R2 quarantine -> Cloudflare Images EXIF/GPS-stripped WebP reconstruction -> public/private pipeline, plus an isolated Cloudflare Container PDF CDR release gate (qpdf + ClamAV). Layout integrity is enforced deterministically via `site.contract.yml` and GitHub QA gates. Billing runs via Paddle (`/pay`).
 
 ### 2.3 Vendryx (Available — Multi-Tenant Social Commerce & COD Operating System)
+- **Website:** https://getvendryx.com
 - **Product Page:** https://syedsystems.dev/products/vendryx
 - **GitHub Showcase:** https://github.com/Syed-Systems/vendryx-public
 - **Source Repository:** https://github.com/Syed-Systems/vendryx-commerce
