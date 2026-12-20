@@ -1,12 +1,12 @@
 # Syed Systems — Full Reference (llms-full.txt)
 
-> Complete corporate, product, engineering services, architecture, and legal compliance reference for Syed Systems (technology division of SMCTi, Dhaka, Bangladesh). Last updated: 2026-12-06.
+> Complete corporate, product, engineering services, architecture, and legal compliance reference for Syed Systems (technology division of SMCTi, Dhaka, Bangladesh). Last updated: 2026-12-21.
 
 ## 1. Corporate Identity & Governance
 
 - **Brand Name:** Syed Systems
 - **Registered Legal & Contracting Entity:** Syed Monsur Construction Technology & ideas Ltd. (SMCTi) — https://smctiltd.com
-- **Relationship:** Syed Systems is the internal software, technology, and engineering consultancy division of SMCTi. Where formal contracts or invoicing apply, SMCTi is the legal entity.
+- **Relationship:** Syed Systems is the internal technology, industrial engineering, process optimization, and software consultancy division of SMCTi. Where formal contracts or invoicing apply, SMCTi is the legal entity.
 - **Address:** 395 Purba Goran, Adarsha School Road, Khilgaon, Dhaka 1219, Bangladesh
 - **Leadership:**
   - Syed Musfiqur Rahman — Managing Director, SMCTi (md@smctiltd.com)
@@ -49,7 +49,7 @@
 - **Source Repository:** https://github.com/Syed-Systems/vendryx-commerce
 - **GitHub Pages:** https://syed-systems.github.io/products/vendryx/
 - **Summary:** Hosted, multi-tenant commerce operating system for merchants selling via Facebook, Instagram, TikTok, WhatsApp, and their own branded storefront with Cash on Delivery (COD) workflows. Features an Apple HIG merchant dashboard, unified Next.js 15 multi-tenant storefront runtime with SSR design tokens, social order review queue, guest checkout, COD fraud scoring, payment gateways (Stripe, bKash, Nagad, SSLCommerz), and automated courier dispatch (Pathao, Steadfast, RedX).
-- **Architecture & Pricing:** Single compiled Rust modular monolith (Axum, Diesel, durable Postgres SAGA workflows, exact decimal money) backed by PostgreSQL 16 `FORCE ROW LEVEL SECURITY` (`tenant_id` on every row) and Redis. Plans: Indefinite Free tier (100 products, 3 staff seats) and Pro tier ($20/month or BDT 1,500/month, 10% discount on 12+ months).
+- **Architecture & Pricing:** Single compiled Rust modular monolith (Axum, Diesel, durable Postgres SAGA workflows, exact decimal money) backed by PostgreSQL 16 `FORCE ROW LEVEL SECURITY` (`tenant_id` on every row) and Redis. Plans: Indefinite Free tier (100 products, 3 staff seats) and Pro tier ($20/month or BDT 2,200/month, 10% discount on 12+ months).
 
 ### 2.4 LogBook Institution (Active Development — Multi-Tenant University LMS & Academic ERP)
 - **GitHub Showcase:** https://github.com/Syed-Systems/logbook-institution-public

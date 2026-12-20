@@ -22,7 +22,7 @@
 
 ## What Is Syed Systems?
 
-**Syed Systems** (`https://syedsystems.dev`) is a software, technology, and engineering consultancy headquartered in Dhaka, Bangladesh, operating as the internal technology division of **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)**. Syed Systems builds first-party software platforms and engineers custom systems for businesses, educational institutions, and industrial operations across three pillars: **Software Products**, **Engineering Services**, and **Intelligent Systems** (Industry 5.0 human-in-the-loop automation).
+**Syed Systems** (`https://syedsystems.dev`) is a technology, industrial engineering, process optimization, and software consultancy headquartered in Dhaka, Bangladesh, operating as the internal technology division of **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)**. Syed Systems builds first-party software platforms and engineers custom systems for businesses, educational institutions, and industrial operations across three pillars: **Software Products**, **Engineering Services**, and **Intelligent Systems** (Industry 5.0 human-in-the-loop automation).
 
 This repository powers **[https://syed-systems.github.io/](https://syed-systems.github.io/)** and serves as the canonical GitHub directory linking every Syed Systems product showcase, official documentation page, legal/compliance reference, and machine-readable AI index (`llms.txt`, `llms-full.txt`, `sitemap.xml`, and Schema.org JSON-LD).
 

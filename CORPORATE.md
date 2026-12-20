@@ -9,7 +9,7 @@
 | :--- | :--- |
 | **Operating Brand** | **Syed Systems** (`syedsystems.dev`) |
 | **Registered Legal Entity** | **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)** |
-| **Relationship** | Syed Systems operates as the internal software, technology, and engineering consultancy division of SMCTi. Syed Systems is not an independent legal entity; where formal contracting applies, **SMCTi** is the contracting and invoicing legal entity. |
+| **Relationship** | Syed Systems operates as the internal technology, industrial engineering, process optimization, and software consultancy division of SMCTi. Syed Systems is not an independent legal entity; where formal contracting applies, **SMCTi** is the contracting and invoicing legal entity. |
 | **Parent Company Website** | [https://smctiltd.com](https://smctiltd.com) |
 | **Jurisdiction** | Bangladesh |
 | **Registered Office Address** | 395 Purba Goran, Adarsha School Road, Khilgaon, Dhaka 1219, Bangladesh |
